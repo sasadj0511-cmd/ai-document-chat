@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ai-doc-chat
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: node server.js
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
